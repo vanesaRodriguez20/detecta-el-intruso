@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detecta el Intruso — Juego Educativo Inclusivo (W3C WCAG 2.2)</title>
+  <!-- Librería CSS: Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tipografías inclusivas y legibles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/index.css?v=7" />
+</head>
+<body>
+  <!-- Enlace de salto directo al contenido principal (WCAG 2.4.1) -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Región en vivo para lectores de pantalla (NVDA, VoiceOver, JAWS) -->
+  <div id="aria-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Contenedor de la aplicación -->
+  <noscript>Este juego necesita JavaScript activado.</noscript>
+  <!-- Imagen de fondo (decorativa) -->
+  <div class="bg-art" aria-hidden="true"></div>
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
